@@ -51,10 +51,8 @@ uint32_t slt(uint8_t rs, uint8_t rt, uint8_t rd);
 uint32_t sltu(uint8_t rs, uint8_t rt, uint8_t rd);
 uint32_t sub(uint8_t rs, uint8_t rt, uint8_t rd);
 uint32_t subu(uint8_t rs, uint8_t rt, uint8_t rd);
-
 uint32_t sll(uint8_t rt, uint8_t rd, uint8_t shamt);
 uint32_t srl(uint8_t rt, uint8_t rd, uint8_t shamt);
-
 uint32_t sb(uint8_t rs, uint8_t rt, uint16_t immediate);
 uint32_t sc(uint8_t rs, uint8_t rt, uint16_t immediate);
 uint32_t sh(uint8_t rs, uint8_t rt, uint16_t immediate);
@@ -72,10 +70,8 @@ uint32_t lw(uint8_t rs, uint8_t rt, uint16_t immediate);
 uint32_t ori(uint8_t rs, uint8_t rt, uint16_t immediate);
 uint32_t slti(uint8_t rs, uint8_t rt, uint16_t immediate);
 uint32_t sltiu(uint8_t rs, uint8_t rt, uint16_t immediate);
-
 uint32_t j(uint32_t address);
 uint32_t jal(uint32_t address);
-
 uint32_t jr(uint8_t rs);
 
 #endif
