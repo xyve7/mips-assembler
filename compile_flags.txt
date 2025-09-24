@@ -1,0 +1,6 @@
+-xc
+-Wall 
+-Wextra
+-Werror
+-std=gnu2x 
+-I./src/include
