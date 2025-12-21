@@ -37,6 +37,16 @@
 #define fp 0b11110   // 30
 #define ra 0b11111   // 31
 
+// Masks to extract stuff
+#define OPCODE(INST) (((INST) >> 26) & 0x3F)
+#define RS(INST) (((INST) >> 21) & 0x1F)
+#define RT(INST) (((INST) >> 16) & 0x1F)
+#define RD(INST) (((INST) >> 11) & 0x1F)
+#define SHAMT(INST) (((INST) >> 6) & 0x1F)
+#define FUNCT(INST) ((INST) & 0x3F)
+#define IMM(INST) ((INST) & 0xFFFF)
+#define ADDR(INST) ((INST) & 0x3FFFFF)
+
 // These integers aren't exactly 26, 6, or 5 bits, so they are approximated
 uint32_t r_type(uint8_t opcode, uint8_t rs, uint8_t rt, uint8_t rd, uint8_t shamt, uint8_t funct);
 uint32_t i_type(uint8_t opcode, uint8_t rs, uint8_t rt, uint16_t immediate);
@@ -44,7 +54,7 @@ uint32_t j_type(uint8_t opcode, uint32_t address);
 
 uint32_t add(uint8_t rs, uint8_t rt, uint8_t rd);
 uint32_t addu(uint8_t rs, uint8_t rt, uint8_t rd);
-uint32_t and (uint8_t rs, uint8_t rt, uint8_t rd);
+uint32_t and(uint8_t rs, uint8_t rt, uint8_t rd);
 uint32_t nor(uint8_t rs, uint8_t rt, uint8_t rd);
 uint32_t or (uint8_t rs, uint8_t rt, uint8_t rd);
 uint32_t slt(uint8_t rs, uint8_t rt, uint8_t rd);

@@ -25,7 +25,7 @@ uint32_t addiu(uint8_t rs, uint8_t rt, uint16_t immediate) {
     return i_type(0x9, rs, rt, immediate);
 }
 
-uint32_t and (uint8_t rs, uint8_t rt, uint8_t rd) {
+uint32_t and(uint8_t rs, uint8_t rt, uint8_t rd) {
     return r_type(0, rs, rt, rd, 0, 0x24);
 }
 uint32_t andi(uint8_t rs, uint8_t rt, uint16_t immediate) {

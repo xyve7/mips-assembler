@@ -1,6 +1,6 @@
 CC = gcc 
 
-CFLAGS = -g -Wall -Wextra -Werror -O2 -std=gnu2x -Isrc/include -march=native
+CFLAGS = -g -Wall -Wextra -Werror -O2 -std=c11 -Isrc/include -march=native
 CFILES = $(shell find src -type f -name '*.c')
 COBJS = $(patsubst src/%,obj/%,$(CFILES:.c=.o))
 
